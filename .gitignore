@@ -1,0 +1,17 @@
+venv/
+
+__pycache__/
+*.pyc
+
+.env
+token.json
+credentials.json
+
+logs/
+
+memory/history.json
+memory/tasks.json
+memory/reminders.json
+
+*.wav
+*.mp3

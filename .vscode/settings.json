@@ -1,0 +1,10 @@
+{
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "args": ["-NoExit", "-Command", "& 'C:\\asistente\\venv\\Scripts\\Activate.ps1'"]
+        }
+    },
+    "python.defaultInterpreterPath": "C:\\asistente\\venv\\Scripts\\python.exe"
+}
